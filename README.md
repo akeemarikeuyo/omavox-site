@@ -28,11 +28,11 @@ and commit and push this repo. Styles, fonts and images are edited here.
 ## Serve it at akanniola.com/talkpro
 
 In the **akanniola.com** project (`web_portfolio`), `vercel.json` already has these rewrites; if Vercel gave
-this project a different domain than `talkpro-site.vercel.app`, change it there:
+this project a different domain than `talkpro-site-cu5g.vercel.app`, change it there:
 
 ```json
-{ "source": "/talkpro", "destination": "https://talkpro-site.vercel.app/talkpro" },
-{ "source": "/talkpro/:path*", "destination": "https://talkpro-site.vercel.app/talkpro/:path*" }
+{ "source": "/talkpro", "destination": "https://talkpro-site-cu5g.vercel.app/talkpro" },
+{ "source": "/talkpro/:path*", "destination": "https://talkpro-site-cu5g.vercel.app/talkpro/:path*" }
 ```
 
 ## Privacy
