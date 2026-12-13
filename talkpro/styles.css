@@ -1,0 +1,84 @@
+/* TalkPro pages at akanniola.com/talkpro. Colours and font from the app: navy, mint, Plus Jakarta Sans. */
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_800ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+
+:root {
+  --bg: #0f1720;
+  --card: #1a2430;
+  --raise: #223040;
+  --border: #2a3644;
+  --text: #f2f5f8;
+  --muted: #9aa7b4;
+  --mint: #3dd68c;
+  --blue: #5ab0f7;
+  --grad: linear-gradient(120deg, var(--mint), var(--blue));
+  --radius: 18px;
+  --max: 1080px;
+  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(61, 214, 140, 0.14), transparent 60%),
+    radial-gradient(700px 420px at -10% 30%, rgba(90, 176, 247, 0.07), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font: 17px/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--mint); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 6px; }
+
+.top {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 20px 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.2rem; }
+.brand img { border-radius: 8px; }
+.brand b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.top-cta { color: var(--mint); font-weight: 700; text-decoration: none; white-space: nowrap; }
+
+main { max-width: var(--max); margin: 0 auto; padding: 0 20px 56px; }
+
+h1 { font-weight: 800; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+h2 { font-weight: 800; line-height: 1.25; }
+
+/* ---------- Landing ---------- */
+.hero { max-width: 720px; padding: 64px 0 32px; }
+.hero-logo { border-radius: 22px; margin-bottom: 20px; }
+.grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { font-size: 1.2rem; color: var(--muted); }
+.soon { display: inline-block; background: rgba(61, 214, 140, 0.14); color: var(--mint); font-weight: 700; border-radius: 999px; padding: 6px 16px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; padding-top: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+.card h2 { font-size: 1.15rem; margin: 0 0 6px; }
+.card p { color: var(--muted); margin: 0; }
+
+/* ---------- Policy, terms, support ---------- */
+.doc { max-width: 760px; padding-top: 48px; }
+.doc .updated { color: var(--muted); font-size: 0.95rem; }
+.doc h2 { font-size: clamp(1.35rem, 3.5vw, 1.7rem); margin-top: 36px; color: var(--text); }
+.doc ul { padding-left: 22px; margin: 0 0 14px; }
+.doc li { margin-bottom: 6px; }
+
+.faq { max-width: 760px; }
+.faq details { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { color: var(--mint); }
+.faq details p { color: var(--muted); margin: 10px 0 0; }
+
+footer { border-top: 1px solid var(--border); padding: 28px 16px 44px; text-align: center; color: var(--muted); font-size: 0.95rem; }
+footer a { color: var(--text); }
