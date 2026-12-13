@@ -1,7 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "redirects": [{ "source": "/", "destination": "/talkpro", "permanent": false }],
+  "redirects": [
+    { "source": "/", "destination": "/omavox", "permanent": false },
+    { "source": "/talkpro", "destination": "/omavox", "permanent": true },
+    { "source": "/talkpro/:path*", "destination": "/omavox/:path*", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -1,7 +1,7 @@
-/* TalkPro pages at akanniola.com/talkpro. Colours and font from the app: navy, mint, Plus Jakarta Sans. */
-@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Plus Jakarta Sans'; src: url('/talkpro/fonts/PlusJakartaSans_800ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+/* omaVOX pages at akanniola.com/omavox. Colours and font from the app: navy, mint, Plus Jakarta Sans. */
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/omavox/fonts/PlusJakartaSans_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/omavox/fonts/PlusJakartaSans_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/omavox/fonts/PlusJakartaSans_800ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
 
 :root {
   --bg: #0f1720;
